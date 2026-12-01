@@ -624,7 +624,11 @@ footer.page>*{display:none!important}
   }
 }
 
+/* Embedded view: hide the back link when the page is shown inside an iframe */ .is-embedded .header-meta .breadcrumb{display:none}
 </style>
+<script>
+  if (window.self !== window.top) document.documentElement.classList.add('is-embedded');
+</script>
 </head>
 <body id="top">
 
